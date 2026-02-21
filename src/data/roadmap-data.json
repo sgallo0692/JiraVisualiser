@@ -1,0 +1,929 @@
+{
+  "generatedAt": "2026-02-20T21:45:47.281Z",
+  "source": {
+    "fileName": "roadmap-source.xlsx",
+    "sheetName": "BOX B- Stack Ranked Candidate E",
+    "rowCount": 42,
+    "filteredRowCount": 32,
+    "filteredBy": {
+      "column": "Epic's Snap Line Position for PI",
+      "includeValue": "Above Team's Snap Line"
+    }
+  },
+  "pi": "PI14",
+  "sprints": [
+    {
+      "sprintId": "PI14.1",
+      "label": "PI14.1",
+      "startDate": "2026-02-23",
+      "endDate": "2026-03-06",
+      "order": 0
+    },
+    {
+      "sprintId": "PI14.2",
+      "label": "PI14.2",
+      "startDate": "2026-03-09",
+      "endDate": "2026-03-20",
+      "order": 1
+    },
+    {
+      "sprintId": "PI14.3",
+      "label": "PI14.3",
+      "startDate": "2026-03-23",
+      "endDate": "2026-04-03",
+      "order": 2
+    },
+    {
+      "sprintId": "PI14.4",
+      "label": "PI14.4",
+      "startDate": "2026-04-06",
+      "endDate": "2026-04-17",
+      "order": 3
+    },
+    {
+      "sprintId": "PI14.5",
+      "label": "PI14.5",
+      "startDate": "2026-04-20",
+      "endDate": "2026-05-01",
+      "order": 4
+    },
+    {
+      "sprintId": "PI14.IP",
+      "label": "PI14.IP",
+      "startDate": "2026-05-04",
+      "endDate": "2026-05-22",
+      "order": 5
+    }
+  ],
+  "teams": [
+    "ix.team.quasar",
+    "ix.team.skynet",
+    "ix.team.stark"
+  ],
+  "epics": [
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11511",
+      "epicName": "Ability to show Gracenote show level data in customer reporting",
+      "summary": "GraceNote Reporting :Reporting updates and mappings to bring show level data into customer reports",
+      "loe": "5 Medium",
+      "visibility": "Customer",
+      "piNumber": "PI-14",
+      "team": "ix.team.quasar",
+      "engineeringDivision": "Data Products",
+      "plannedRaw": "PI-14.2 (~Sprint end 20-Mar-2026)",
+      "sprintId": "PI14.2",
+      "sprintSuffix": "2",
+      "sprintOrder": 1,
+      "parentLink": {
+        "label": "PMO-1342 Gracenote Show-Level Reporting",
+        "key": "PMO-1342"
+      },
+      "programLink": {
+        "label": "PMO-1727 Gracenote Measurement Reporting",
+        "key": "PMO-1727"
+      },
+      "betLink": {
+        "label": "PMO-38 Streaming TV & Video Value Stream",
+        "key": "PMO-38"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11964",
+      "epicName": "Release Marketplace Localized fields to some Platonics and Billing tables to External Reporting",
+      "summary": "Reporting - Release localized reporting for marketplaces",
+      "loe": "3 Small",
+      "visibility": "Customer",
+      "piNumber": "PI-14",
+      "team": "ix.team.quasar",
+      "engineeringDivision": "Data Products",
+      "plannedRaw": "PI-14.2 (~Sprint end 20-Mar-2026)",
+      "sprintId": "PI14.2",
+      "sprintSuffix": "2",
+      "sprintOrder": 1,
+      "parentLink": {
+        "label": "PMO-629 Localized currencies and timezones for marketplace users",
+        "key": "PMO-629"
+      },
+      "programLink": {
+        "label": "PMO-1799 Local Currency Support for Marketplaces and Data Vendors",
+        "key": "PMO-1799"
+      },
+      "betLink": {
+        "label": "PMO-53 Marketplaces Value Stream",
+        "key": "PMO-53"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11561",
+      "epicName": "Release RP Sampling in Reporting API, UI and Looker External",
+      "summary": "IX2X RP Sampling : Release Sampling in Reporting API, UI and Looker External",
+      "loe": "1 XS",
+      "visibility": "Customer",
+      "piNumber": "PI-14",
+      "team": "ix.team.quasar",
+      "engineeringDivision": "Data Products",
+      "plannedRaw": "PI-14.3 (~Sprint end 03-Apr-2026)",
+      "sprintId": "PI14.3",
+      "sprintSuffix": "3",
+      "sprintOrder": 2,
+      "parentLink": {
+        "label": "PMO-1044 IX2X Edge Sampling. Phase - 1",
+        "key": "PMO-1044"
+      },
+      "programLink": {
+        "label": "PMO-1041 IX2x | Log Data Optimizations",
+        "key": "PMO-1041"
+      },
+      "betLink": {
+        "label": "PMO-52 Data Platform Value Stream",
+        "key": "PMO-52"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11596",
+      "epicName": "Phase 2 - Apply Incentives to Marketplace Packages (Data)",
+      "summary": "Phase 2- Apply Incentives to Marketplace Packages (Data)",
+      "loe": "5 Medium",
+      "visibility": "Customer",
+      "piNumber": "PI-14",
+      "team": "ix.team.quasar",
+      "engineeringDivision": "Data Products",
+      "plannedRaw": "PI-14.3 (~Sprint end 03-Apr-2026)",
+      "sprintId": "PI14.3",
+      "sprintSuffix": "3",
+      "sprintOrder": 2,
+      "parentLink": {
+        "label": "PMO-1675 Apply Incentive Programs (MIP) to Marketplace Packages",
+        "key": "PMO-1675"
+      },
+      "programLink": {
+        "label": "PMO-1797 Incentive Programs",
+        "key": "PMO-1797"
+      },
+      "betLink": {
+        "label": "PMO-53 Marketplaces Value Stream",
+        "key": "PMO-53"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11837",
+      "epicName": "[PI-14 Deployment] Update Field Types in Reporting to power Preview Formats",
+      "summary": "[PI-14 Deployment] Update Field Types in Reporting to power Preview Formats",
+      "loe": "1 XS",
+      "visibility": "Customer",
+      "piNumber": "PI-14",
+      "team": "ix.team.quasar",
+      "engineeringDivision": "Data Products",
+      "plannedRaw": "PI-14.3 (~Sprint end 03-Apr-2026)",
+      "sprintId": "PI14.3",
+      "sprintSuffix": "3",
+      "sprintOrder": 2,
+      "parentLink": {
+        "label": "PMO-1867 Report value formatting",
+        "key": "PMO-1867"
+      },
+      "programLink": {
+        "label": "PMO-1743 Internationalization",
+        "key": "PMO-1743"
+      },
+      "betLink": {
+        "label": "PMO-58 Application Platform Value Stream",
+        "key": "PMO-58"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11848",
+      "epicName": "Phase 2- Gracenote show level data in customer reporting",
+      "summary": "Phase 2 - GraceNote Reporting :Reporting updates to bring show level data into customer reports",
+      "loe": "3 Small",
+      "visibility": "Customer",
+      "piNumber": "PI-14",
+      "team": "ix.team.quasar",
+      "engineeringDivision": "Data Products",
+      "plannedRaw": "PI-14.4 (~Sprint end 17-Apr-2026)",
+      "sprintId": "PI14.4",
+      "sprintSuffix": "4",
+      "sprintOrder": 3,
+      "parentLink": {
+        "label": "PMO-1342 Gracenote Show-Level Reporting",
+        "key": "PMO-1342"
+      },
+      "programLink": {
+        "label": "PMO-1727 Gracenote Measurement Reporting",
+        "key": "PMO-1727"
+      },
+      "betLink": {
+        "label": "PMO-38 Streaming TV & Video Value Stream",
+        "key": "PMO-38"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11945",
+      "epicName": "Parent Seller Reporting",
+      "summary": "Support for accountGroupIDs in looker embed",
+      "loe": "5 Medium",
+      "visibility": "Customer",
+      "piNumber": "PI-14",
+      "team": "ix.team.quasar",
+      "engineeringDivision": "Data Products",
+      "plannedRaw": "PI-14.4 (~Sprint end 17-Apr-2026)",
+      "sprintId": "PI14.4",
+      "sprintSuffix": "4",
+      "sprintOrder": 3,
+      "parentLink": {
+        "label": "PMO-2024 Parent Seller Account - Data & Customer Observability",
+        "key": "PMO-2024"
+      },
+      "programLink": {
+        "label": "PMO-1943 Parent Seller Account",
+        "key": "PMO-1943"
+      },
+      "betLink": {
+        "label": "PMO-58 Application Platform Value Stream",
+        "key": "PMO-58"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-10121",
+      "epicName": "Remove Dependency of AD_Unit from BH, CAL and MLO",
+      "summary": "Remove/Extend Dependency of AD_Unit from BH, CAL and MLO",
+      "loe": "3 Small",
+      "visibility": "Customer",
+      "piNumber": "PI-14",
+      "team": "ix.team.quasar",
+      "engineeringDivision": "Data Products",
+      "plannedRaw": "PI-14.5 (~Sprint end 01-May-2026)",
+      "sprintId": "PI14.5",
+      "sprintSuffix": "5",
+      "sprintOrder": 4,
+      "parentLink": {
+        "label": "PMO-510 Cassandra: TinyINT Deathclocks",
+        "key": "PMO-510"
+      },
+      "programLink": {
+        "label": "PMO-144 Data Serviceability",
+        "key": "PMO-144"
+      },
+      "betLink": {
+        "label": "PMO-52 Data Platform Value Stream",
+        "key": "PMO-52"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11187",
+      "epicName": "PINC resolution Action Items PI13/14 and Must do adhocs",
+      "summary": "PI-13/14 epic to address the PINC resolution action items",
+      "loe": "3 Small",
+      "visibility": "Tech",
+      "piNumber": "PI-14",
+      "team": "ix.team.quasar",
+      "engineeringDivision": "Data Products",
+      "plannedRaw": "PI-14.5 (~Sprint end 01-May-2026)",
+      "sprintId": "PI14.5",
+      "sprintSuffix": "5",
+      "sprintOrder": 4,
+      "parentLink": {
+        "label": "PMO-843 Data Platform PINC remediation",
+        "key": "PMO-843"
+      },
+      "programLink": {
+        "label": "PMO-842 Data Platform Quality Strategy and PINC remediation",
+        "key": "PMO-842"
+      },
+      "betLink": {
+        "label": "PMO-52 Data Platform Value Stream",
+        "key": "PMO-52"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11712",
+      "epicName": "BTO Platonics Reporting Extensions",
+      "summary": "MLO BTO: BTO Platonic Reporting Extensions",
+      "loe": "5 Medium",
+      "visibility": "Services",
+      "piNumber": "PI-14",
+      "team": "ix.team.quasar",
+      "engineeringDivision": "Data Products",
+      "plannedRaw": "PI-14.5 (~Sprint end 01-May-2026)",
+      "sprintId": "PI14.5",
+      "sprintSuffix": "5",
+      "sprintOrder": 4,
+      "parentLink": {
+        "label": "PMO-1173 BTO IX Data Reporting Needs",
+        "key": "PMO-1173"
+      },
+      "programLink": {
+        "label": "PMO-123 Traffic Optimisation - BTO",
+        "key": "PMO-123"
+      },
+      "betLink": {
+        "label": "PMO-56 Optimization Value Stream",
+        "key": "PMO-56"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11892",
+      "epicName": "Fabric Ad Request Rejection Reporting",
+      "summary": "New platonic aggregating slot and fabric rejection counts and reasons.",
+      "loe": "5 Medium",
+      "visibility": "Customer",
+      "piNumber": "PI-14",
+      "team": "ix.team.quasar",
+      "engineeringDivision": "Data Products",
+      "plannedRaw": "PI-14.5 (~Sprint end 01-May-2026)",
+      "sprintId": "PI14.5",
+      "sprintSuffix": "5",
+      "sprintOrder": 4,
+      "parentLink": {
+        "label": "PMO-1920 M1.2: Bid traffic filtering reporting MVP",
+        "key": "PMO-1920"
+      },
+      "programLink": {
+        "label": "PMO-1562 Exchange Fabric",
+        "key": "PMO-1562"
+      },
+      "betLink": {
+        "label": "PMO-57 Exchange Platform Value Stream",
+        "key": "PMO-57"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11954",
+      "epicName": "Inventory Estimates API - Content Channel and Network support",
+      "summary": "ability to retrieve avails for content channel and content network dims",
+      "loe": "3 Small",
+      "visibility": "Customer",
+      "piNumber": "PI-14",
+      "team": "ix.team.quasar",
+      "engineeringDivision": "Data Products",
+      "plannedRaw": "PI-14.5 (~Sprint end 01-May-2026)",
+      "sprintId": "PI14.5",
+      "sprintSuffix": "5",
+      "sprintOrder": 4,
+      "parentLink": {
+        "label": "PMO-1654 Network / Channel targeting for MP/IVP deals",
+        "key": "PMO-1654"
+      },
+      "programLink": {
+        "label": "PMO-63 Deals and Curation Features",
+        "key": "PMO-63"
+      },
+      "betLink": {
+        "label": "PMO-53 Marketplaces Value Stream",
+        "key": "PMO-53"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-12014",
+      "epicName": "Unified Reporting Schema – Database Design",
+      "summary": "Unified Reporting Schema – Database Design",
+      "loe": "3 Small",
+      "visibility": "Tech",
+      "piNumber": "PI-14",
+      "team": "ix.team.quasar",
+      "engineeringDivision": "Data Products",
+      "plannedRaw": "PI-14.5 (~Sprint end 01-May-2026)",
+      "sprintId": "PI14.5",
+      "sprintSuffix": "5",
+      "sprintOrder": 4,
+      "parentLink": {
+        "label": "PMO-1931 Table Abstractor Redesign - Reporting",
+        "key": "PMO-1931"
+      },
+      "programLink": {
+        "label": "PMO-554 DAG Serviceability",
+        "key": "PMO-554"
+      },
+      "betLink": {
+        "label": "PMO-52 Data Platform Value Stream",
+        "key": "PMO-52"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-12038",
+      "epicName": "Audit Platonics Config",
+      "summary": "Audit and Reconfigure top 5 Platonics Jobs Resource Utilization",
+      "loe": "3 Small",
+      "visibility": "Tech",
+      "piNumber": "PI-14",
+      "team": "ix.team.quasar",
+      "engineeringDivision": "Data Products",
+      "plannedRaw": "PI-14.5 (~Sprint end 01-May-2026)",
+      "sprintId": "PI14.5",
+      "sprintSuffix": "5",
+      "sprintOrder": 4,
+      "parentLink": {
+        "label": "PMO-1242 Reporting serviceability maintenance",
+        "key": "PMO-1242"
+      },
+      "programLink": {
+        "label": "PMO-50 Reporting Serviceability",
+        "key": "PMO-50"
+      },
+      "betLink": {
+        "label": "PMO-52 Data Platform Value Stream",
+        "key": "PMO-52"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-7565",
+      "epicName": "Add new ctv dimensions to demand_video_daily and content genre tables",
+      "summary": "Platonics: Add new ctv dimensions to demand_video_daily and content genre tables",
+      "loe": "3 Small",
+      "visibility": "Customer",
+      "piNumber": "PI-14",
+      "team": "ix.team.quasar",
+      "engineeringDivision": "Data Products",
+      "plannedRaw": "PI-14.5 (~Sprint end 01-May-2026)",
+      "sprintId": "PI14.5",
+      "sprintSuffix": "5",
+      "sprintOrder": 4,
+      "parentLink": {
+        "label": "PMO-614 Add new ctv dimensions to demand_video_daily",
+        "key": "PMO-614"
+      },
+      "programLink": {
+        "label": "PMO-900 STV Reporting",
+        "key": "PMO-900"
+      },
+      "betLink": {
+        "label": "PMO-38 Streaming TV & Video Value Stream",
+        "key": "PMO-38"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11947",
+      "epicName": "Trino: Marketplaces MIP and VIP data points addition to billing tables",
+      "summary": "Trino: Marketplaces MIP and VIP data points addition to billing tables",
+      "loe": "1 XS",
+      "visibility": "Customer",
+      "piNumber": "PI-14",
+      "team": "ix.team.skynet",
+      "engineeringDivision": "Data Platform",
+      "plannedRaw": "PI-14.1 (~Sprint end 06-Mar-2026)",
+      "sprintId": "PI14.1",
+      "sprintSuffix": "1",
+      "sprintOrder": 0,
+      "parentLink": {
+        "label": "PMO-1675 Apply Incentive Programs (MIP) to Marketplace Packages",
+        "key": "PMO-1675"
+      },
+      "programLink": {
+        "label": "PMO-1797 Incentive Programs",
+        "key": "PMO-1797"
+      },
+      "betLink": {
+        "label": "PMO-53 Marketplaces Value Stream",
+        "key": "PMO-53"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11311",
+      "epicName": "Hubble Decepticons Spark 3.5.7 Upgrade",
+      "summary": "Iceberg Migration: Hubble Decepticons Spark 2.3.2 ->  3.5.7 Upgrade",
+      "loe": "3 Small",
+      "visibility": "Tech",
+      "piNumber": "PI-14",
+      "team": "ix.team.skynet",
+      "engineeringDivision": "Data Platform",
+      "plannedRaw": "PI-14.2 (~Sprint end 20-Mar-2026)",
+      "sprintId": "PI14.2",
+      "sprintSuffix": "2",
+      "sprintOrder": 1,
+      "parentLink": {
+        "label": "PMO-1302 Apache Iceberg Data Lake",
+        "key": "PMO-1302"
+      },
+      "programLink": {
+        "label": "PMO-1301 Data Trino Platform",
+        "key": "PMO-1301"
+      },
+      "betLink": {
+        "label": "PMO-52 Data Platform Value Stream",
+        "key": "PMO-52"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-12061",
+      "epicName": "Hubble Insights Spark 3.5.7 Upgrade",
+      "summary": "Iceberg Migration: Hubble Insights Aggregators Spark 2.3.2 ->  3.5.7 Upgrade",
+      "loe": "3 Small",
+      "visibility": "Tech",
+      "piNumber": "PI-14",
+      "team": "ix.team.skynet",
+      "engineeringDivision": "Data Platform",
+      "plannedRaw": "PI-14.4 (~Sprint end 17-Apr-2026)",
+      "sprintId": "PI14.4",
+      "sprintSuffix": "4",
+      "sprintOrder": 3,
+      "parentLink": {
+        "label": "PMO-1302 Apache Iceberg Data Lake",
+        "key": "PMO-1302"
+      },
+      "programLink": {
+        "label": "PMO-1301 Data Trino Platform",
+        "key": "PMO-1301"
+      },
+      "betLink": {
+        "label": "PMO-52 Data Platform Value Stream",
+        "key": "PMO-52"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11309",
+      "epicName": "Iceberg  Migration  Phase - 1",
+      "summary": "Iceberg Migration: Migrate the Platonic table to Trino iceberg Phase - 1",
+      "loe": "13 Large",
+      "visibility": "Tech",
+      "piNumber": "PI-14",
+      "team": "ix.team.skynet",
+      "engineeringDivision": "Data Platform",
+      "plannedRaw": "PI-14.5 (~Sprint end 01-May-2026)",
+      "sprintId": "PI14.5",
+      "sprintSuffix": "5",
+      "sprintOrder": 4,
+      "parentLink": {
+        "label": "PMO-1302 Apache Iceberg Data Lake",
+        "key": "PMO-1302"
+      },
+      "programLink": {
+        "label": "PMO-1301 Data Trino Platform",
+        "key": "PMO-1301"
+      },
+      "betLink": {
+        "label": "PMO-52 Data Platform Value Stream",
+        "key": "PMO-52"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11855",
+      "epicName": "Data Platform: Unique Dimensions migrated from Hive to Iceberg",
+      "summary": "Iceberg Migration: Unique Dimensions migrated from Hive to Iceberg",
+      "loe": "3 Small",
+      "visibility": "Tech",
+      "piNumber": "PI-14",
+      "team": "ix.team.skynet",
+      "engineeringDivision": "Data Platform",
+      "plannedRaw": "PI-14.5 (~Sprint end 01-May-2026)",
+      "sprintId": "PI14.5",
+      "sprintSuffix": "5",
+      "sprintOrder": 4,
+      "parentLink": {
+        "label": "PMO-1302 Apache Iceberg Data Lake",
+        "key": "PMO-1302"
+      },
+      "programLink": {
+        "label": "PMO-1301 Data Trino Platform",
+        "key": "PMO-1301"
+      },
+      "betLink": {
+        "label": "PMO-52 Data Platform Value Stream",
+        "key": "PMO-52"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-9259",
+      "epicName": "Data Platform - Audit Metrics System",
+      "summary": "Data Platform Audit Metrics: [MVP] Build a new DB system  for data audit metrics from the current InfluxDB (Brainiac) system to a new scalable system.",
+      "loe": "5 Medium",
+      "visibility": "Tech",
+      "piNumber": "PI-14",
+      "team": "ix.team.skynet",
+      "engineeringDivision": "Data Platform",
+      "plannedRaw": "PI-14.5 (~Sprint end 01-May-2026)",
+      "sprintId": "PI14.5",
+      "sprintSuffix": "5",
+      "sprintOrder": 4,
+      "parentLink": {
+        "label": "PMO-1870 Data Platform Mimir Migration (Brainiac Deprecation)",
+        "key": "PMO-1870"
+      },
+      "programLink": {
+        "label": "PMO-143 Blackhole Data Platform",
+        "key": "PMO-143"
+      },
+      "betLink": {
+        "label": "PMO-52 Data Platform Value Stream",
+        "key": "PMO-52"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11580",
+      "epicName": "IX2X RP Sampling: Phase 1 - Platonics Release",
+      "summary": "IX2X RP Sampling: Release RP Sampling for Reporting Aggregation Jobs.",
+      "loe": "1 XS",
+      "visibility": "Tech",
+      "piNumber": "PI-14",
+      "team": "ix.team.stark",
+      "engineeringDivision": "Data Platform",
+      "plannedRaw": "PI-14.2 (~Sprint end 20-Mar-2026)",
+      "sprintId": "PI14.2",
+      "sprintSuffix": "2",
+      "sprintOrder": 1,
+      "parentLink": {
+        "label": "PMO-1044 IX2X Edge Sampling. Phase - 1",
+        "key": "PMO-1044"
+      },
+      "programLink": {
+        "label": "PMO-1041 IX2x | Log Data Optimizations",
+        "key": "PMO-1041"
+      },
+      "betLink": {
+        "label": "PMO-52 Data Platform Value Stream",
+        "key": "PMO-52"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11861",
+      "epicName": "Fabric Reporting Extension",
+      "summary": "[Fabric] New auditlogs added to support fabric observability in LLDA",
+      "loe": "1 XS",
+      "visibility": "Tech",
+      "piNumber": "PI-14",
+      "team": "ix.team.stark",
+      "engineeringDivision": "Data Platform",
+      "plannedRaw": "PI-14.3 (~Sprint end 03-Apr-2026)",
+      "sprintId": "PI14.3",
+      "sprintSuffix": "3",
+      "sprintOrder": 2,
+      "parentLink": {
+        "label": "PMO-1949 M2.1: Geo corrective bid traffic routing MVP",
+        "key": "PMO-1949"
+      },
+      "programLink": {
+        "label": "PMO-1562 Exchange Fabric",
+        "key": "PMO-1562"
+      },
+      "betLink": {
+        "label": "PMO-57 Exchange Platform Value Stream",
+        "key": "PMO-57"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11853",
+      "epicName": "IX2X Avro Parquet Transformation - MVP",
+      "summary": "IX2X Avro Parquet Transformation: MVP - Deploy the Beekeeper ingestion cluster with Avro-parquet transformation on X% of the network.",
+      "loe": "5 Medium",
+      "visibility": "Tech",
+      "piNumber": "PI-14",
+      "team": "ix.team.stark",
+      "engineeringDivision": "Data Platform",
+      "plannedRaw": "PI-14.4 (~Sprint end 17-Apr-2026)",
+      "sprintId": "PI14.4",
+      "sprintSuffix": "4",
+      "sprintOrder": 3,
+      "parentLink": {
+        "label": "PMO-1998 IX2X Avro Parquet Transformation",
+        "key": "PMO-1998"
+      },
+      "programLink": {
+        "label": "PMO-1041 IX2x | Log Data Optimizations",
+        "key": "PMO-1041"
+      },
+      "betLink": {
+        "label": "PMO-52 Data Platform Value Stream",
+        "key": "PMO-52"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11934",
+      "epicName": "MLO BTO Model Training Optimization",
+      "summary": "As an Engineer, I am looking to optimize the over all model training time for the BTO models.",
+      "loe": "1 XS",
+      "visibility": "Tech",
+      "piNumber": "PI-14",
+      "team": "ix.team.stark",
+      "engineeringDivision": "Data Platform",
+      "plannedRaw": "PI-14.4 (~Sprint end 17-Apr-2026)",
+      "sprintId": "PI14.4",
+      "sprintSuffix": "4",
+      "sprintOrder": 3,
+      "parentLink": {
+        "label": "PMO-1788 MLO DataOPS & Serviceability",
+        "key": "PMO-1788"
+      },
+      "programLink": {
+        "label": "PMO-144 Data Serviceability",
+        "key": "PMO-144"
+      },
+      "betLink": {
+        "label": "PMO-52 Data Platform Value Stream",
+        "key": "PMO-52"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-7841",
+      "epicName": "Exchange Pod IX Cloud Auditlogs",
+      "summary": "Analyze and design the pipeline for downloading the exchange pod auditlogs from the edge DC's",
+      "loe": "3 Small",
+      "visibility": "Tech",
+      "piNumber": "PI-14",
+      "team": "ix.team.stark",
+      "engineeringDivision": "Data Platform",
+      "plannedRaw": "PI-14.4 (~Sprint end 17-Apr-2026)",
+      "sprintId": "PI14.4",
+      "sprintSuffix": "4",
+      "sprintOrder": 3,
+      "parentLink": {
+        "label": "PMO-2062 M2:  Auditlog decentralization",
+        "key": "PMO-2062"
+      },
+      "programLink": {
+        "label": "PMO-2060 Exchange Pod",
+        "key": "PMO-2060"
+      },
+      "betLink": {
+        "label": "PMO-57 Exchange Platform Value Stream",
+        "key": "PMO-57"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11049",
+      "epicName": "IX2X Auditlog Sampling - Disable Auditlogs.",
+      "summary": "IX2X RP Sampling: Disable Sampled Logging and Release sampling for LLDA Jobs and audit dashboards for TOPX partners",
+      "loe": "1 XS",
+      "visibility": "Tech",
+      "piNumber": "PI-14",
+      "team": "ix.team.stark",
+      "engineeringDivision": "Data Platform",
+      "plannedRaw": "PI-14.5 (~Sprint end 01-May-2026)",
+      "sprintId": "PI14.5",
+      "sprintSuffix": "5",
+      "sprintOrder": 4,
+      "parentLink": {
+        "label": "PMO-1044 IX2X Edge Sampling. Phase - 1",
+        "key": "PMO-1044"
+      },
+      "programLink": {
+        "label": "PMO-1041 IX2x | Log Data Optimizations",
+        "key": "PMO-1041"
+      },
+      "betLink": {
+        "label": "PMO-52 Data Platform Value Stream",
+        "key": "PMO-52"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11502",
+      "epicName": "Blackhole Staging Cluster Migration",
+      "summary": "BH2: Blackhole Staging Cluster Migration to IX1 Network.",
+      "loe": "1 XS",
+      "visibility": "Tech",
+      "piNumber": "PI-14",
+      "team": "ix.team.stark",
+      "engineeringDivision": "Data Platform",
+      "plannedRaw": "PI-14.5 (~Sprint end 01-May-2026)",
+      "sprintId": "PI14.5",
+      "sprintSuffix": "5",
+      "sprintOrder": 4,
+      "parentLink": {
+        "label": "PMO-580 Blackhole platform run the business",
+        "key": "PMO-580"
+      },
+      "programLink": {
+        "label": "PMO-143 Blackhole Data Platform",
+        "key": "PMO-143"
+      },
+      "betLink": {
+        "label": "PMO-52 Data Platform Value Stream",
+        "key": "PMO-52"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11503",
+      "epicName": "Data K8s System Design",
+      "summary": "Data K8s : [Complex Design] System Design for Data K8s Cluster.",
+      "loe": "3 Small",
+      "visibility": "Tech",
+      "piNumber": "PI-14",
+      "team": "ix.team.stark",
+      "engineeringDivision": "Data Platform",
+      "plannedRaw": "PI-14.5 (~Sprint end 01-May-2026)",
+      "sprintId": "PI14.5",
+      "sprintSuffix": "5",
+      "sprintOrder": 4,
+      "parentLink": {
+        "label": "PMO-152 Data K8's: Auditlogs Streaming for Auctions and Impressions.",
+        "key": "PMO-152"
+      },
+      "programLink": {
+        "label": "PMO-983 IX2X Data K8's Streaming Platform",
+        "key": "PMO-983"
+      },
+      "betLink": {
+        "label": "PMO-52 Data Platform Value Stream",
+        "key": "PMO-52"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-12082",
+      "epicName": "CLP Pilot - Data K8s Jobs Logging",
+      "summary": "CLP Pilot - Data K8s Spark job logs on the new Data K8s platform",
+      "loe": "3 Small",
+      "visibility": "Tech",
+      "piNumber": "PI-14",
+      "team": "ix.team.stark",
+      "engineeringDivision": "Data Platform",
+      "plannedRaw": "PI-14.5 (~Sprint end 01-May-2026)",
+      "sprintId": "PI14.5",
+      "sprintSuffix": "5",
+      "sprintOrder": 4,
+      "parentLink": {
+        "label": "PMO-152 Data K8's: Auditlogs Streaming for Auctions and Impressions.",
+        "key": "PMO-152"
+      },
+      "programLink": {
+        "label": "PMO-983 IX2X Data K8's Streaming Platform",
+        "key": "PMO-983"
+      },
+      "betLink": {
+        "label": "PMO-52 Data Platform Value Stream",
+        "key": "PMO-52"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-11048",
+      "epicName": "Data Platform Support Work PI-14",
+      "summary": "PI-14 Data Platform:  Operational Support and PINC Action Items Work",
+      "loe": "1 XS",
+      "visibility": "Tech",
+      "piNumber": "PI-14",
+      "team": "ix.team.stark",
+      "engineeringDivision": "Data Platform",
+      "plannedRaw": "PI-14.IP (~Sprint end 22-May-2026)",
+      "sprintId": "PI14.IP",
+      "sprintSuffix": "IP",
+      "sprintOrder": 5,
+      "parentLink": {
+        "label": "PMO-843 Data Platform PINC remediation",
+        "key": "PMO-843"
+      },
+      "programLink": {
+        "label": "PMO-842 Data Platform Quality Strategy and PINC remediation",
+        "key": "PMO-842"
+      },
+      "betLink": {
+        "label": "PMO-52 Data Platform Value Stream",
+        "key": "PMO-52"
+      }
+    },
+    {
+      "issueType": "Epic",
+      "issueKey": "DTC-12127",
+      "epicName": "Fabric Aggregation Reporting",
+      "summary": "Fabric Aggregation : New platonic aggregating slot and fabric rejection counts and reasons.",
+      "loe": "5 Medium",
+      "visibility": "Customer",
+      "piNumber": "PI-14",
+      "team": "ix.team.stark",
+      "engineeringDivision": "Data Platform",
+      "plannedRaw": "TBD",
+      "sprintId": "TBD",
+      "sprintSuffix": "TBD",
+      "sprintOrder": -1,
+      "parentLink": {
+        "label": "PMO-1920 M1.2: Bid traffic filtering reporting MVP",
+        "key": "PMO-1920"
+      },
+      "programLink": {
+        "label": "PMO-1562 Exchange Fabric",
+        "key": "PMO-1562"
+      },
+      "betLink": {
+        "label": "PMO-57 Exchange Platform Value Stream",
+        "key": "PMO-57"
+      }
+    }
+  ]
+}
